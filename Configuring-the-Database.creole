@@ -15,11 +15,10 @@ doctrine:
 ## Setting up the Database to be UTF8
 One mistake even seasoned developers make when starting a Symfony project is forgetting to set up default charset and collation on their database, ending up with latin type collations, which are default for most databases. They might even remember to do it the very first time, but forget that it's all gone after running a relatively common command during development:
 
-`php app/console doctrine:database:drop --force
- php app/console doctrine:database:create`
+<pre><code>php app/console doctrine:database:drop --force
+php app/console doctrine:database:create</code></pre>
 
 ## Add Mapping Information
-
 Doctrine allows you to work with databases in a much more interesting way than just fetching rows of scalar data into an array. Instead, Doctrine allows you to fetch entire objects out of the database, and to persist entire objects to the database. For Doctrine to be able to do this, you must map your database tables to specific PHP classes, and the columns on those tables must be mapped to specific properties on their corresponding PHP classes.
 
 You'll provide this mapping information in the form of "metadata", a collection of rules that tells Doctrine exactly how the Product class and its properties should be mapped to a specific database table. This metadata can be specified in a number of different formats, including YAML, XML or directly inside the Product class via DocBlock annotations:
