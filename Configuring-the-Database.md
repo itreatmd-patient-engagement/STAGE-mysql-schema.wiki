@@ -1,0 +1,3 @@
+One of the most common and challenging tasks for any application involves persisting and reading information to and from a database. Although the Symfony Framework doesn't integrate any component to work with databases, it provides tight integration with a third-party library called Doctrine. Doctrine's sole goal is to give you powerful tools to make database interactions easy and flexible.
+
+In this chapter, you'll learn how to start leveraging Doctrine in your Symfony projects to give you rich database interactions.
