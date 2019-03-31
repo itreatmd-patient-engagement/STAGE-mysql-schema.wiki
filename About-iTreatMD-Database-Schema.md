@@ -1,6 +1,6 @@
 ## Documenting database designs can be a time-consuming process. 
-
 MySQL Workbench includes DBDoc that enables a DBA or developer to deliver point-and-click database documentation. Models can be documented in either HTML or plain text format, and includes all the objects and models in a current MySQL Workbench session. MySQL Workbench gives developers a complete set of visual tools to create, edit, and manage SQL queries, database connections and objects.
+![Schema](https://github.com/itreatmd-patient-engagement/STAGE-mysql-schema/blob/master/Schema.png)
 
 We support MariaDB version 10.0, which includes reimplemented features from MySQL 5.6 and 5.7.Visual SQL Editor
 The visual SQL Editor lets developers build, edit and run queries, create and edit data, and view and export results. Color syntax highlighting, context sensitive help and auto-complete aids in writing and debugging SQL statements. And EXPLAIN plans can easily be gathered to help optimize queries. The SQL Editor provides:
