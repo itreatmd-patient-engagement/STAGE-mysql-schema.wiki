@@ -2,8 +2,7 @@ One of the most common and challenging tasks for any application involves persis
 
 In this chapter, you'll learn how to start leveraging Doctrine in your Symfony projects to give you rich database interactions. [Doctrine](https://www.doctrine-project.org/) is an open source project made available for free under the MIT license. It is built by people who work on it for free in their spare time. Consider donating to the project to support the development team.
 
-`YAML
-# app/config/config.yml
+`YAML app/config/config.yml
 doctrine:
     dbal:
         driver:   pdo_mysql
